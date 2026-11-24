@@ -1,0 +1,14 @@
+{
+  "name": "oj-systems",
+  "description": "Oliver Jordan business systems: routing, model tiers, fan-out, and verification.",
+  "owner": {
+    "name": "Oliver Jordan"
+  },
+  "plugins": [
+    {
+      "name": "oj-mode",
+      "source": "./",
+      "description": "One front door for every business task. Routing, model tiers, fan-out, and verification."
+    }
+  ]
+}

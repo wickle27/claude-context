@@ -1,0 +1,9 @@
+{
+  "name": "oj-mode",
+  "version": "0.1.0",
+  "description": "One front door for Oliver Jordan's businesses. Routes any task to the right skill, sets model and effort per task type, fans out agents on hard decisions, and verifies every output.",
+  "author": {
+    "name": "Oliver Jordan"
+  },
+  "keywords": ["router", "ojf", "operations", "small-business", "orchestration"]
+}
