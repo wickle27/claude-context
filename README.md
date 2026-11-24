@@ -47,6 +47,8 @@ Shared knowledge base for Oliver Jordan's AI stack. Claude builds and maintains 
 3. Oliver reviews and merges. Nothing lands on `main` without his approval.
 
 ## Privacy
+API keys live only on Oliver's PC (Windows environment variables or a local `.env`). `.env.example` lists the variable names with no values. `.gitignore` blocks `.env`, `*.key`, and `token.json`.
+
 Private repo. Family details, minor athlete names, backups, archives, scripts, and data files are excluded. Do not add patient data, account numbers, API keys, or passwords.
 
 Last sync: 2026-11-24
