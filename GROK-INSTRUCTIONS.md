@@ -8,7 +8,8 @@ Reviewer and second builder. Claude is the primary builder. You check logic, fin
 ## Start every task
 1. Read `context/profile.md` and `context/operating-preferences.md`.
 2. Read the workstream file for the project in `context/workstreams/`.
-3. Read any skill in `skills/` that covers the task. Skills are the source of truth for process and brand facts.
+3. For GW trading, read `local/gw-trading/00-GW-INDEX.md` and `local/gw-trading/01_System/CURRENT-SOURCES.md`.
+4. Read any skill in `skills/` that covers the task. Skills are the source of truth for process and brand facts.
 
 ## Rules
 | Rule | Detail |

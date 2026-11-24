@@ -1,5 +1,12 @@
 # GW Trading: Gary Williams Confluence System
 
+**Full detail:** `local/gw-trading/00-GW-INDEX.md` (timeline, evidence, open questions). Source files: `local/gw-trading/`.
+
+## Evidence status (2026-11-24)
+- Call tiers A+/A/B failed the 2010 to 2018 holdout. No put rule passes.
+- No live trades on these rules. Rules frozen. Paper book runs as a forward test.
+- Options rule when trading: 45 to 60 DTE, $1,000 max premium, 2 open max, 50% stop, day-5 review, exit by day 20.
+
 ## Overall goal (2026-11-23)
 Make money. Direction of the stock is the priority. Option play is secondary. Blend GW signals with other direction evidence. Focus on individual stocks that move, not the overall market.
 

@@ -17,8 +17,9 @@ Shared knowledge base for Oliver Jordan's AI stack. Claude builds and maintains 
 | `context/workstreams/` | One file per active project or venture |
 | `skills/` | Claude skill library (SKILL.md + supporting files) |
 | `plugins/oj-mode/` | oj-mode router plugin and its skills |
-| `outputs/ojf/` | OJF content outputs (from `OJF-Cowork/outputs`) |
-| `local/` | Markdown pulled from local folders on Oliver's PC |
+| `local/gw-trading/` | GW Trading Folder markdown. **Start with `00-GW-INDEX.md`.** |
+| `local/ojf-business/` | OJF business folder: system files, decisions, plans, outputs, AI collaboration |
+| `local/my-agent/` | Fullstack agent setup docs |
 
 ## Workstreams
 
@@ -46,6 +47,6 @@ Shared knowledge base for Oliver Jordan's AI stack. Claude builds and maintains 
 3. Oliver reviews and merges. Nothing lands on `main` without his approval.
 
 ## Privacy
-Private repo. Family details and minor athlete names are excluded. Do not add patient data, account numbers, API keys, or passwords.
+Private repo. Family details, minor athlete names, backups, archives, scripts, and data files are excluded. Do not add patient data, account numbers, API keys, or passwords.
 
 Last sync: 2026-11-24
