@@ -243,12 +243,12 @@ Identify the final digit of the current year.
 | 3 | Baby bull | Lows of previous year tested early (by March/April). Rest of year robust to upside. |
 | 4 | Sluggish bull | Good year but not as robust as Year 3. Very good Oct-Jan move expected. |
 | 5 | Strong bull | Exceptionally strong to upside, especially Fall/Winter Zone. Summer slide seldom seen. |
-| **6** | **Bull, digesting** | **Mostly sideways to up, digesting prior year's gains. Good moves both directions in first half. Good upward movement in Fall/Winter Zone.** |
+| 6 | Bull, digesting | Mostly sideways to up, digesting prior year's gains. Good moves both directions in first half. Good upward movement in Fall/Winter Zone. |
 | 7 | Choppy bull, possible crash | Very choppy with larger swings both directions. Expect a hard sell-off, sometimes a crash or severe correction. Decline depth is generally a great buy point. May be the low point of the next few years. |
 | 8 | Continued bull, summer scare | Continues from Year 7 drop. Strong moves up, brief sideways digestion. Sharp summer decline likely scares people out. Extremely strong Fall Trading Zone following the Sept/Oct low. |
 | 9 | Roaring bull, top forming | Roaring bull, generally hits high this year or next. Larger moves, now beginning to show in BOTH directions. |
 
-**2026 ends in 6 — Bull, digesting** (bolded row above).
+**Compute the year type from the run date.** Take the last digit of the run date's year and use that row. Example: a run on 2026-11-29 uses row 6; a run on 2027-01-04 uses row 7. Never carry a year type forward from an earlier run or from this file.
 
 #### Layer 2 — Month-to-Month Pattern
 
@@ -261,17 +261,17 @@ Identify the final digit of the current year.
 | May | Earnings | 50/50 month. First half stocks rise as earnings finish. Second half, possible profit taking as earnings end. |
 | June | Warnings | Tough, tired, sluggish. Potential rise 7th-22nd. Can be choppy or dead. Watch for entry points last 2-3 days of month. |
 | July | Earnings | Can be good, but look for profit taking near mid-month. Summer choppy/flat. |
-| **August** | **Earnings** | **Upside earnings effect ends quickly. Choppy, downside bias. Profit taking (possible sell-off) last 10 days of month.** |
+| August | Earnings | Upside earnings effect ends quickly. Choppy, downside bias. Profit taking (possible sell-off) last 10 days of month. |
 | September | Warnings | First 10 days: look for upward move, often followed by decline. Frequently declines after the 10th. Entry points last few days of month. |
 | October | Earnings | **Not verified in transcripts.** Treat as "pattern data not loaded" for this month — do not invent. |
 | November | Earnings | **Not verified in transcripts.** Treat as "pattern data not loaded" for this month — do not invent. |
 | December | Year-end | **Not verified in transcripts.** Treat as "pattern data not loaded" for this month — do not invent. |
 
-Current month (August, bolded above) — upside earnings effect already fading, expect choppy/downside bias, watch for profit-taking pressure in the final 10 days.
+**Compute the current month from the run date** and use that row. Where the run date falls inside the month matters for rows that name days (for example, "last 10 days of month"). If the row is October, November, or December, apply the missing-data guardrail below. Never hardcode the current month in this file.
 
 **Reconciling with Layer 1:** the month pattern is read inside the year-type context, not in isolation. Per Gary (ES Session 2): "The month-to-month in a year that ends in zero and the month-to-month of a year that ends in two — the years aren't going to be the same." The year context can flip the expected direction of a typical month pattern. Example: month says 50/50, year says digesting bull → lean slightly constructive but do not force it.
 
-#### Layer 3 — Movement Zone (fully loaded — computed from the date)
+#### Layer 3 — Movement Zone (fully loaded — computed from the run date)
 
 | Zone | Dates | Duration expectation | Setup behavior |
 |---|---|---|---|
