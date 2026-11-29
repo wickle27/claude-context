@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-"""GW Hitlist deterministic proximity engine.
+"""GW Hitlist deterministic proximity engine (v2).
 
 Reads a JSON payload of Active hitlist tickers, computes distance to the
-nearest watch zone, buckets each name, assigns an explicit action flag,
-and ranks by tightness (closest-to-firing first).
+nearest watch zone on the thesis side, buckets each name, assigns an
+explicit action flag, and ranks by tightness (closest-to-firing first).
+
+v2 zone selection is direction-aware: calls get the nearest floor at or
+below price, puts get the nearest lid at or above price. If no zone sits
+on the thesis side (or the direction is not calls/puts), the engine falls
+back to the nearest zone by absolute distance and sets on_thesis_side to
+false; when the direction is valid it also raises no_zone_on_thesis_side.
 
 Usage:
     python3 hitlist_triage.py input.json
@@ -33,7 +39,8 @@ Output JSON:
 {
   "summary": {counts per action, "read_first": ticker or null},
   "tickers": [per-ticker records with nearest_zone, distance_pct, side,
-              bucket, action, tightness_rank, stale, flags, note]
+              on_thesis_side, bucket, action, tightness_rank, stale,
+              flags, note]
 }
 
 Stdlib only. No trading logic. The engine narrows and times; it never
@@ -84,6 +91,7 @@ def triage_ticker(row, as_of, cfg):
         "nearest_zone": None,
         "distance_pct": None,
         "side": None,
+        "on_thesis_side": None,
         "bucket": None,
         "action": None,
         "tightness_rank": None,
@@ -115,8 +123,25 @@ def triage_ticker(row, as_of, cfg):
         rec["note"] = ("no price" if price is None else "no valid zones")
         return rec
 
-    # Nearest zone by absolute % distance
-    nearest = min(zones, key=lambda z: abs(price - z) / z)
+    # Thesis-side zone selection (v2). Calls: nearest floor at or below
+    # price. Puts: nearest lid at or above price.
+    if rec["direction"] == "calls":
+        candidates = [z for z in zones if z <= price]
+    elif rec["direction"] == "puts":
+        candidates = [z for z in zones if z >= price]
+    else:
+        candidates = []
+
+    if candidates:
+        nearest = min(candidates, key=lambda z: abs(price - z) / z)
+        rec["on_thesis_side"] = True
+    else:
+        # Fallback: nearest by absolute % distance, marked degraded.
+        nearest = min(zones, key=lambda z: abs(price - z) / z)
+        rec["on_thesis_side"] = False
+        if rec["direction"] in ("calls", "puts"):
+            flags.append("no_zone_on_thesis_side")
+
     dist_pct = (price - nearest) / nearest * 100.0
     rec["nearest_zone"] = nearest
     rec["distance_pct"] = round(dist_pct, 2)
