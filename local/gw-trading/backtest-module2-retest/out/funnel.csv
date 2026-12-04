@@ -1,0 +1,11 @@
+side,step,bars,leads,dates
+calls,stock 233 SLI 3/4+,61556,29110,752
+calls,+ movers top third $2+,18422,9020,732
+calls,+ 3+ hard support,7482,4516,684
+calls,+ Daily SLI 3/4+,1047,965,400
+calls,+ market 233 SLI (= M2),650,609,207
+puts,stock 233 SLI 3/4+,63746,29953,753
+puts,+ movers top third $2+,19160,9300,731
+puts,+ 3+ hard support,8260,5160,700
+puts,+ Daily SLI 3/4+,1316,1196,440
+puts,+ market 233 SLI (= M2),841,789,240
