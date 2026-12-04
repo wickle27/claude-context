@@ -1,0 +1,93 @@
+      variant  side    n  dates  hit5  mean5  edge5  pos5  dates5 verdict5  hit10  mean10  edge10  pos10  dates10 verdict10  hit15  mean15  edge15  pos15  dates15 verdict15  reach4_15  adv_med
+           M2 calls  609    207 47.78  -0.48  -0.82 41.06     207     DROP  50.90    0.79   -0.98  44.93      207      DROP  54.84    1.52   -1.11  43.00      207      DROP      67.32    -3.23
+           M2  puts  789    240 43.73  -0.93  -0.28 48.33     240     DROP  47.15   -0.56    0.52  54.17      240     WATCH  46.77   -1.15    0.72  55.83      240      PASS      63.62    -4.28
+     M2-nomkt calls  965    400 48.70  -0.21  -0.63 41.75     400     DROP  49.84    0.32   -1.22  42.00      400      DROP  52.02    0.85   -1.29  40.00      400      DROP      66.42    -3.28
+     M2-nomkt  puts 1196    440 44.31  -0.81  -0.02 52.73     440     DROP  47.16   -0.47    0.91  54.55      440     WATCH  47.24   -1.02    1.37  58.18      440      PASS      61.87    -4.27
+    M2-noDSLI calls 3006    319 51.40   0.12  -0.32 42.01     319     DROP  53.29    0.95   -0.49  47.02      319      DROP  53.09    1.23   -0.69  45.14      319      DROP      66.40    -3.42
+    M2-noDSLI  puts 3504    352 46.63  -0.38   0.10 50.00     352     DROP  48.17   -0.42    0.15  55.11      352      DROP  46.26   -1.41    0.41  54.55      352     WATCH      65.07    -4.08
+      M2-core calls  190    116 48.42  -0.94  -1.07 43.10     116     DROP  50.53    0.03   -1.03  40.52      116      DROP  52.63    0.84   -1.22  43.10      116      DROP      63.68    -3.01
+      M2-core  puts  236    143 47.88  -0.91  -0.20 48.95     143     DROP  47.46   -0.61    0.19  55.24      143      DROP  45.76   -0.92    0.80  52.45      143     WATCH      60.59    -4.36
+M2-core-nomkt calls  291    203 48.45  -0.62  -0.81 42.86     203     DROP  48.45   -0.31   -1.40  40.39      203      DROP  49.48   -0.00   -1.96  39.41      203      DROP      64.60    -3.01
+M2-core-nomkt  puts  342    227 47.66  -0.76  -0.09 51.10     227     DROP  48.25   -0.37    0.41  53.30      227     WATCH  47.66   -0.50    1.03  55.51      227      PASS      59.65    -4.18
+
+ side                    step  bars  leads  dates
+calls      stock 233 SLI 3/4+ 61556  29110    752
+calls  + movers top third $2+ 18422   9020    732
+calls       + 3+ hard support  7482   4516    684
+calls        + Daily SLI 3/4+  1047    965    400
+calls + market 233 SLI (= M2)   650    609    207
+ puts      stock 233 SLI 3/4+ 63746  29953    753
+ puts  + movers top third $2+ 19160   9300    731
+ puts       + 3+ hard support  8260   5160    700
+ puts        + Daily SLI 3/4+  1316   1196    440
+ puts + market 233 SLI (= M2)   841    789    240
+
+ variant  side                     split  value    n  dates  edge5  pos5  hit5
+      M2 calls     Fall/Winter Oct1-Jan1   True  137     47  -0.93 40.43 47.45
+      M2 calls     Fall/Winter Oct1-Jan1  False  472    160  -0.79 41.25 47.88
+      M2 calls     Dec 1-8 profit taking   True    6      3  -3.41 33.33 16.67
+      M2 calls     Dec 1-8 profit taking  False  603    204  -0.79 41.18 48.09
+      M2 calls    SUPER 6 (trading days)   True  189     61  -1.24 37.70 44.44
+      M2 calls    SUPER 6 (trading days)  False  420    146  -0.65 42.47 49.29
+      M2 calls   Year ending in 6 (2026)   True  209     75  -1.48 38.67 41.63
+      M2 calls   Year ending in 6 (2026)  False  400    132  -0.45 42.42 51.00
+      M2 calls Weekly state 3+ trade way   True  211    126  -1.28 41.27 48.34
+      M2 calls Weekly state 3+ trade way  False  398    158  -0.92 43.04 47.49
+      M2 calls                 half-year 2023H2    7      5  -3.56 20.00 14.29
+      M2 calls                 half-year 2024H1   73     34   0.13 35.29 45.21
+      M2 calls                 half-year 2024H2   93     31  -2.02 29.03 45.16
+      M2 calls                 half-year 2025H1  109     30  -0.57 60.00 56.88
+      M2 calls                 half-year 2025H2  118     32   1.05 50.00 55.93
+      M2 calls                 half-year 2026H1  134     42  -1.93 33.33 43.28
+      M2 calls                 half-year 2026H2   75     33  -0.90 45.45 38.67
+      M2  puts     Fall/Winter Oct1-Jan1   True  203     50   1.67 60.00 46.31
+      M2  puts     Fall/Winter Oct1-Jan1  False  586    190  -0.80 45.26 42.83
+      M2  puts     Dec 1-8 profit taking   True   12      3  -0.38 66.67 41.67
+      M2  puts     Dec 1-8 profit taking  False  777    237  -0.28 48.10 43.76
+      M2  puts    SUPER 6 (trading days)   True  271     71  -0.00 49.30 46.86
+      M2  puts    SUPER 6 (trading days)  False  518    169  -0.40 47.93 42.08
+      M2  puts   Year ending in 6 (2026)   True  218     70  -0.30 47.14 44.95
+      M2  puts   Year ending in 6 (2026)  False  571    170  -0.28 48.82 43.26
+      M2  puts Weekly state 3+ trade way   True  249    127  -0.23 44.88 40.96
+      M2  puts Weekly state 3+ trade way  False  540    203  -0.16 50.25 45.00
+      M2  puts                 half-year 2023H2   27      6  -0.52 50.00 29.63
+      M2  puts                 half-year 2024H1  122     47  -0.15 53.19 40.16
+      M2  puts                 half-year 2024H2  149     41   0.44 58.54 50.34
+      M2  puts                 half-year 2025H1  127     37  -1.10 43.24 48.03
+      M2  puts                 half-year 2025H2  146     39  -0.39 38.46 36.99
+      M2  puts                 half-year 2026H1  130     41  -0.71 43.90 43.85
+      M2  puts                 half-year 2026H2   88     29   0.29 51.72 46.59
+M2-nomkt calls     Fall/Winter Oct1-Jan1   True  223     98   0.12 46.94 51.12
+M2-nomkt calls     Fall/Winter Oct1-Jan1  False  742    302  -0.87 40.07 47.98
+M2-nomkt calls     Dec 1-8 profit taking   True   15      8  -1.62 50.00 33.33
+M2-nomkt calls     Dec 1-8 profit taking  False  950    392  -0.61 41.58 48.95
+M2-nomkt calls    SUPER 6 (trading days)   True  302    116  -0.88 36.21 48.68
+M2-nomkt calls    SUPER 6 (trading days)  False  663    284  -0.53 44.01 48.72
+M2-nomkt calls   Year ending in 6 (2026)   True  306    125  -1.38 37.60 43.79
+M2-nomkt calls   Year ending in 6 (2026)  False  659    275  -0.29 43.64 50.99
+M2-nomkt calls Weekly state 3+ trade way   True  351    230  -0.67 45.22 50.14
+M2-nomkt calls Weekly state 3+ trade way  False  614    295  -0.68 42.71 47.88
+M2-nomkt calls                 half-year 2023H2   29     15  -1.78 40.00 51.72
+M2-nomkt calls                 half-year 2024H1  117     60  -0.56 36.67 46.15
+M2-nomkt calls                 half-year 2024H2  158     71  -0.41 36.62 44.30
+M2-nomkt calls                 half-year 2025H1  162     56  -0.12 55.36 53.09
+M2-nomkt calls                 half-year 2025H2  193     73   0.23 47.95 57.51
+M2-nomkt calls                 half-year 2026H1  188     72  -2.10 29.17 42.55
+M2-nomkt calls                 half-year 2026H2  118     53  -0.40 49.06 45.76
+M2-nomkt  puts     Fall/Winter Oct1-Jan1   True  295    104   1.19 62.50 46.44
+M2-nomkt  puts     Fall/Winter Oct1-Jan1  False  901    336  -0.40 49.70 43.62
+M2-nomkt  puts     Dec 1-8 profit taking   True   22     11   0.84 72.73 54.55
+M2-nomkt  puts     Dec 1-8 profit taking  False 1174    429  -0.05 52.21 44.12
+M2-nomkt  puts    SUPER 6 (trading days)   True  406    128  -0.00 53.12 48.03
+M2-nomkt  puts    SUPER 6 (trading days)  False  790    312  -0.03 52.56 42.41
+M2-nomkt  puts   Year ending in 6 (2026)   True  370    126  -0.18 50.00 45.68
+M2-nomkt  puts   Year ending in 6 (2026)  False  826    314   0.04 53.82 43.70
+M2-nomkt  puts Weekly state 3+ trade way   True  384    215   0.17 50.23 41.93
+M2-nomkt  puts Weekly state 3+ trade way  False  812    352  -0.01 52.84 45.44
+M2-nomkt  puts                 half-year 2023H2   39     15  -0.50 40.00 30.77
+M2-nomkt  puts                 half-year 2024H1  165     75  -0.38 56.00 42.42
+M2-nomkt  puts                 half-year 2024H2  209     75   0.90 61.33 50.72
+M2-nomkt  puts                 half-year 2025H1  181     66  -0.31 48.48 46.41
+M2-nomkt  puts                 half-year 2025H2  232     83   0.01 51.81 38.36
+M2-nomkt  puts                 half-year 2026H1  214     74   0.10 50.00 44.39
+M2-nomkt  puts                 half-year 2026H2  156     52  -0.57 50.00 47.44
